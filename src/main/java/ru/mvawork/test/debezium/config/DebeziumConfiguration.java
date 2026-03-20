@@ -6,6 +6,13 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class DebeziumConfiguration {
 
+    private String customerDbHost = "localhost";;
+    private String customerDbPort = "3305";
+    private String customerDbUsername = "user";
+    private String customerDbPassword = "password";;
+    private String customerDbName = "customerdb";
+
+
     @Bean
     public io.debezium.config.Configuration customerConnector() {
         return io.debezium.config.Configuration.create()
